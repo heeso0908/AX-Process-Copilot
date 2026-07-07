@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.claude/
+output/reports/*.md
+!output/reports/.gitkeep
+.DS_Store

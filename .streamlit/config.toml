@@ -1,0 +1,8 @@
+# 참고 저장소 디자인 토큰 기반 Streamlit 테마
+[theme]
+base = "light"
+primaryColor = "#1570d1"        # brand
+backgroundColor = "#f2f5f9"     # surface
+secondaryBackgroundColor = "#ffffff"  # card
+textColor = "#0e1624"           # foreground
+font = "sans serif"
